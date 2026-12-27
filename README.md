@@ -8,10 +8,10 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | --- | --- |
 | Package | `praxo_core` |
 | Registry | [Hex](https://hex.pm/packages/praxo_core) |
-| Install | `{:praxo_core, "~> 0.24.0"}` |
+| Install | `{:praxo_core, "~> 0.25.0"}` |
 | Current version | `0.25.0` |
 | Registry publication | published |
-| Publication status | published 0.24.0 on Hex; source tag elixir/v0.25.0 |
+| Publication status | published 0.25.0 on Hex; source tag elixir/v0.25.0 |
 | Canonical source tag | [`elixir/v0.25.0`](https://github.com/axisvela/praxo-core/tree/elixir/v0.25.0) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.4.0` |
@@ -34,7 +34,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 Install the package:
 
 ```elixir
-{:praxo_core, "~> 0.24.0"}
+{:praxo_core, "~> 0.25.0"}
 ```
 
 See the [full Elixir README](language/elixir/README.md) for complete installation, build, and verification commands.
