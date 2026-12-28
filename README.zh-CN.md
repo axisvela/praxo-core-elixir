@@ -11,10 +11,10 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 包名 | `praxo_core` |
 | 注册表 | [Hex](https://hex.pm/packages/praxo_core) |
 | 安装 | `{:praxo_core, "~> 0.25.0"}` |
-| 当前源码版本 | `0.25.0` |
+| 当前源码版本 | `0.26.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.25.0 on Hex; source tag elixir/v0.25.0 |
-| 规范源码标签 | [`elixir/v0.25.0`](https://github.com/axisvela/praxo-core/tree/elixir/v0.25.0) |
+| 发布状态 | published 0.25.0 on Hex; source tag elixir/v0.26.0 |
+| 规范源码标签 | [`elixir/v0.26.0`](https://github.com/axisvela/praxo-core/tree/elixir/v0.26.0) |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.4.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/elixir/) / [English](https://axisvela.github.io/praxo-core/languages/elixir/) |
