@@ -11,12 +11,12 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 包名 | `praxo_core` |
 | 注册表 | [Hex](https://hex.pm/packages/praxo_core) |
 | 安装 | `{:praxo_core, "~> 0.26.0"}` |
-| 当前源码版本 | `0.26.0` |
+| 当前源码版本 | `0.27.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.26.0 on Hex; source tag elixir/v0.26.0 |
-| 规范源码标签 | [`elixir/v0.26.0`](https://github.com/axisvela/praxo-core/tree/elixir/v0.26.0) |
+| 发布状态 | published 0.26.0 on Hex; source tag elixir/v0.27.0 |
+| 规范源码标签 | `elixir/v0.27.0`（暂存，尚未创建） |
 | 层级 | Core |
-| 契约 | `SPEC_VERSION` `0.4.0` |
+| 契约 | `SPEC_VERSION` `0.5.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/elixir/) / [English](https://axisvela.github.io/praxo-core/languages/elixir/) |
 | 许可证 | MIT |
 
@@ -40,7 +40,7 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | MCP client | native | `Praxo.Mcp`; stdio, plus `Praxo.McpHttp.transport` for Streamable HTTP 2025-03-26; loopback coverage includes redirect refusal, empty non-2xx rejection and timeout mapping |
 | Harmovela sink | native | `Praxo.HarmovelaSink` |
 | OpenTelemetry sink | native (transport seam) | `Praxo.OtelSink` and `Praxo.OtelMetrics`; caller supplies OTLP/HTTP transport |
-| Subagent delegation | native | `Praxo.SubagentManager` |
+| Subagent delegation | native (governed) | `Praxo.Contract04.Delegation`; shared `SubagentRequest`/`SubagentResult`/`SubagentTask`; legacy `Praxo.SubagentManager` removed |
 | Retriever | native | `Praxo.Document`, `Praxo.FuncRetriever` |
 
 ## 示例与教程
